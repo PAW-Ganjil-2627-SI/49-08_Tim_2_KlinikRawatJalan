@@ -88,3 +88,8 @@ Route::middleware('auth')->group(function () {
 Route::get('/api/pasiens', function () {
     return \App\Models\Pasien::all();
 });
+
+// Endpoint API untuk praktikum deployment
+Route::get('/api/obats', function () {
+    return \App\Models\Obat::all();
+});
