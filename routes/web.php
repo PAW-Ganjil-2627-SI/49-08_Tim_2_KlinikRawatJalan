@@ -93,3 +93,8 @@ Route::get('/api/pasiens', function () {
 Route::get('/api/obats', function () {
     return \App\Models\Obat::all();
 });
+
+// Endpoint API untuk praktikum deployment (Vladien)
+Route::get('/api/polikliniks', function () {
+    return \App\Models\RuangPoliklinik::all();
+});
