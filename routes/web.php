@@ -84,3 +84,8 @@ Route::middleware('auth')->group(function () {
             ->name('polikliniks.destroy');
     });
 });
+
+// Endpoint API untuk praktikum deployment
+Route::get('/api/obats', function () {
+    return \App\Models\Obat::all();
+});
