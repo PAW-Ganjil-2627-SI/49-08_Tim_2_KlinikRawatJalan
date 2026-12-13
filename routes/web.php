@@ -84,3 +84,7 @@ Route::middleware('auth')->group(function () {
             ->name('polikliniks.destroy');
     });
 });
+// Endpoint API untuk praktikum deployment
+Route::get('/api/pasiens', function () {
+    return \App\Models\Pasien::all();
+});
